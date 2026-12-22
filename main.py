@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = 'All night I held your star and lights, and this morning you thanked Santa.'
+ENTRY = 'All night I held your star, your lights, and a secret engagement ring hidden in my branches, and this morning you thanked Santa.'
 
 
 def main():
